@@ -1,0 +1,383 @@
+============================================================
+OUTLIER GAP REPORT
+============================================================
+
+Summary by Joint:
+  Joint_50: 421 outliers
+  Joint_54: 405 outliers
+  Joint_58: 394 outliers
+  Joint_46: 353 outliers
+  Joint_59: 348 outliers
+  Joint_55: 336 outliers
+  Joint_42: 324 outliers
+  Joint_47: 318 outliers
+  Joint_51: 318 outliers
+  Joint_60: 313 outliers
+  Joint_52: 301 outliers
+  Joint_56: 297 outliers
+  Joint_43: 288 outliers
+  Joint_48: 284 outliers
+  Joint_33: 269 outliers
+  Joint_29: 267 outliers
+  Joint_30: 255 outliers
+  R_SmallToe: 247 outliers
+  Joint_34: 243 outliers
+  Joint_26: 238 outliers
+  Joint_25: 237 outliers
+  Joint_44: 235 outliers
+  Joint_57: 235 outliers
+  Joint_31: 234 outliers
+  Joint_37: 233 outliers
+  Joint_35: 230 outliers
+  Joint_61: 227 outliers
+  Joint_38: 220 outliers
+  Joint_49: 218 outliers
+  Joint_53: 210 outliers
+  Joint_27: 199 outliers
+  Joint_39: 196 outliers
+  R_Heel: 176 outliers
+  Joint_28: 171 outliers
+  Joint_36: 170 outliers
+  Joint_40: 168 outliers
+  Joint_32: 167 outliers
+  L_Ankle: 163 outliers
+  Joint_45: 163 outliers
+  R_Ankle: 155 outliers
+  Joint_23: 152 outliers
+  L_Heel: 132 outliers
+  Joint_24: 130 outliers
+  Joint_62: 125 outliers
+  Joint_63: 114 outliers
+  Joint_41: 112 outliers
+  L_SmallToe: 101 outliers
+  L_Elbow: 92 outliers
+  Joint_65: 91 outliers
+  L_BigToe: 88 outliers
+  R_BigToe: 77 outliers
+  L_Knee: 66 outliers
+  R_Hip: 63 outliers
+  L_Hip: 61 outliers
+  R_Knee: 57 outliers
+  Joint_64: 55 outliers
+  R_Elbow: 54 outliers
+  Joint_66: 53 outliers
+  L_Shoulder: 8 outliers
+  R_Shoulder: 7 outliers
+  L_Wrist: 7 outliers
+  Joint_137: 7 outliers
+  Joint_78: 6 outliers
+  Joint_79: 6 outliers
+  Joint_80: 6 outliers
+  Joint_81: 6 outliers
+  Joint_82: 6 outliers
+  Joint_83: 6 outliers
+  Joint_84: 6 outliers
+  Joint_85: 6 outliers
+  Joint_86: 6 outliers
+  Joint_121: 6 outliers
+  Joint_122: 6 outliers
+  Joint_123: 6 outliers
+  Joint_126: 6 outliers
+  Joint_131: 6 outliers
+  Joint_132: 6 outliers
+  Joint_133: 6 outliers
+  Joint_138: 6 outliers
+  Joint_139: 6 outliers
+  Joint_140: 6 outliers
+  Joint_163: 6 outliers
+  Joint_167: 6 outliers
+  Joint_173: 6 outliers
+  R_Eye: 5 outliers
+  Joint_68: 5 outliers
+  Joint_70: 5 outliers
+  Joint_71: 5 outliers
+  Joint_74: 5 outliers
+  Joint_114: 5 outliers
+  Joint_120: 5 outliers
+  Joint_124: 5 outliers
+  Joint_125: 5 outliers
+  Joint_127: 5 outliers
+  Joint_128: 5 outliers
+  Joint_129: 5 outliers
+  Joint_130: 5 outliers
+  Joint_134: 5 outliers
+  Joint_135: 5 outliers
+  Joint_136: 5 outliers
+  Joint_141: 5 outliers
+  Joint_142: 5 outliers
+  Joint_143: 5 outliers
+  Joint_161: 5 outliers
+  Joint_162: 5 outliers
+  Joint_164: 5 outliers
+  Joint_165: 5 outliers
+  Joint_166: 5 outliers
+  Joint_168: 5 outliers
+  Joint_169: 5 outliers
+  Joint_170: 5 outliers
+  Joint_171: 5 outliers
+  Joint_172: 5 outliers
+  Joint_174: 5 outliers
+  Joint_175: 5 outliers
+  Joint_176: 5 outliers
+  Joint_177: 5 outliers
+  Joint_180: 5 outliers
+  Joint_183: 5 outliers
+  Joint_184: 5 outliers
+  Joint_194: 5 outliers
+  Joint_200: 5 outliers
+  Joint_201: 5 outliers
+  Joint_247: 5 outliers
+  Joint_255: 5 outliers
+  Joint_270: 5 outliers
+  Joint_271: 5 outliers
+  L_Eye: 4 outliers
+  R_Ear: 4 outliers
+  Joint_67: 4 outliers
+  Joint_73: 4 outliers
+  Joint_75: 4 outliers
+  Joint_76: 4 outliers
+  Joint_77: 4 outliers
+  Joint_87: 4 outliers
+  Joint_88: 4 outliers
+  Joint_90: 4 outliers
+  Joint_91: 4 outliers
+  Joint_92: 4 outliers
+  Joint_94: 4 outliers
+  Joint_95: 4 outliers
+  Joint_96: 4 outliers
+  Joint_98: 4 outliers
+  Joint_99: 4 outliers
+  Joint_100: 4 outliers
+  Joint_101: 4 outliers
+  Joint_102: 4 outliers
+  Joint_103: 4 outliers
+  Joint_104: 4 outliers
+  Joint_106: 4 outliers
+  Joint_107: 4 outliers
+  Joint_108: 4 outliers
+  Joint_109: 4 outliers
+  Joint_110: 4 outliers
+  Joint_111: 4 outliers
+  Joint_112: 4 outliers
+  Joint_115: 4 outliers
+  Joint_116: 4 outliers
+  Joint_117: 4 outliers
+  Joint_118: 4 outliers
+  Joint_119: 4 outliers
+  Joint_144: 4 outliers
+  Joint_146: 4 outliers
+  Joint_147: 4 outliers
+  Joint_148: 4 outliers
+  Joint_149: 4 outliers
+  Joint_150: 4 outliers
+  Joint_151: 4 outliers
+  Joint_152: 4 outliers
+  Joint_154: 4 outliers
+  Joint_155: 4 outliers
+  Joint_156: 4 outliers
+  Joint_157: 4 outliers
+  Joint_158: 4 outliers
+  Joint_159: 4 outliers
+  Joint_160: 4 outliers
+  Joint_179: 4 outliers
+  Joint_182: 4 outliers
+  Joint_188: 4 outliers
+  Joint_190: 4 outliers
+  Joint_191: 4 outliers
+  Joint_192: 4 outliers
+  Joint_193: 4 outliers
+  Joint_195: 4 outliers
+  Joint_196: 4 outliers
+  Joint_197: 4 outliers
+  Joint_198: 4 outliers
+  Joint_202: 4 outliers
+  Joint_203: 4 outliers
+  Joint_204: 4 outliers
+  Joint_206: 4 outliers
+  Joint_207: 4 outliers
+  Joint_208: 4 outliers
+  Joint_209: 4 outliers
+  Joint_210: 4 outliers
+  Joint_211: 4 outliers
+  Joint_212: 4 outliers
+  Joint_213: 4 outliers
+  Joint_214: 4 outliers
+  Joint_216: 4 outliers
+  Joint_217: 4 outliers
+  Joint_218: 4 outliers
+  Joint_219: 4 outliers
+  Joint_246: 4 outliers
+  Joint_251: 4 outliers
+  Joint_254: 4 outliers
+  Joint_257: 4 outliers
+  Joint_258: 4 outliers
+  Joint_259: 4 outliers
+  Joint_260: 4 outliers
+  Joint_262: 4 outliers
+  Joint_263: 4 outliers
+  Joint_264: 4 outliers
+  Joint_265: 4 outliers
+  Joint_266: 4 outliers
+  Nose: 3 outliers
+  L_Ear: 3 outliers
+  R_Wrist: 3 outliers
+  Joint_69: 3 outliers
+  Joint_72: 3 outliers
+  Joint_89: 3 outliers
+  Joint_93: 3 outliers
+  Joint_97: 3 outliers
+  Joint_105: 3 outliers
+  Joint_113: 3 outliers
+  Joint_145: 3 outliers
+  Joint_153: 3 outliers
+  Joint_178: 3 outliers
+  Joint_181: 3 outliers
+  Joint_185: 3 outliers
+  Joint_186: 3 outliers
+  Joint_187: 3 outliers
+  Joint_189: 3 outliers
+  Joint_199: 3 outliers
+  Joint_205: 3 outliers
+  Joint_215: 3 outliers
+  Joint_220: 3 outliers
+  Joint_221: 3 outliers
+  Joint_222: 3 outliers
+  Joint_223: 3 outliers
+  Joint_224: 3 outliers
+  Joint_225: 3 outliers
+  Joint_226: 3 outliers
+  Joint_227: 3 outliers
+  Joint_228: 3 outliers
+  Joint_229: 3 outliers
+  Joint_230: 3 outliers
+  Joint_231: 3 outliers
+  Joint_232: 3 outliers
+  Joint_233: 3 outliers
+  Joint_234: 3 outliers
+  Joint_235: 3 outliers
+  Joint_236: 3 outliers
+  Joint_237: 3 outliers
+  Joint_238: 3 outliers
+  Joint_239: 3 outliers
+  Joint_240: 3 outliers
+  Joint_241: 3 outliers
+  Joint_242: 3 outliers
+  Joint_243: 3 outliers
+  Joint_244: 3 outliers
+  Joint_245: 3 outliers
+  Joint_248: 3 outliers
+  Joint_249: 3 outliers
+  Joint_250: 3 outliers
+  Joint_252: 3 outliers
+  Joint_253: 3 outliers
+  Joint_256: 3 outliers
+  Joint_261: 3 outliers
+  Joint_267: 3 outliers
+  Joint_268: 3 outliers
+  Joint_269: 3 outliers
+
+------------------------------------------------------------
+Detailed List (first 100 entries):
+
+Frame  798 | Nose         | Axis X | Accel: -0.1390
+Frame  798 | Nose         | Axis Y | Accel: -0.0368
+Frame  798 | Nose         | Axis Z | Accel: 0.1262
+Frame  665 | L_Eye        | Axis X | Accel: -0.0169
+Frame  798 | L_Eye        | Axis X | Accel: -0.1514
+Frame  798 | L_Eye        | Axis Y | Accel: -0.0385
+Frame  798 | L_Eye        | Axis Z | Accel: 0.1251
+Frame  665 | R_Eye        | Axis X | Accel: -0.0233
+Frame  798 | R_Eye        | Axis X | Accel: -0.1423
+Frame  798 | R_Eye        | Axis Y | Accel: -0.0390
+Frame  665 | R_Eye        | Axis Z | Accel: 0.0180
+Frame  798 | R_Eye        | Axis Z | Accel: 0.1278
+Frame  798 | L_Ear        | Axis X | Accel: -0.1578
+Frame  798 | L_Ear        | Axis Y | Accel: -0.0387
+Frame  798 | L_Ear        | Axis Z | Accel: 0.1057
+Frame  665 | R_Ear        | Axis X | Accel: -0.0159
+Frame  798 | R_Ear        | Axis X | Accel: -0.1630
+Frame  798 | R_Ear        | Axis Y | Accel: -0.0395
+Frame  798 | R_Ear        | Axis Z | Accel: 0.1467
+Frame  663 | L_Shoulder   | Axis X | Accel: 0.0166
+Frame  798 | L_Shoulder   | Axis X | Accel: -0.1892
+Frame  798 | L_Shoulder   | Axis Y | Accel: -0.0537
+Frame  570 | L_Shoulder   | Axis Z | Accel: 0.0156
+Frame  579 | L_Shoulder   | Axis Z | Accel: 0.0174
+Frame  682 | L_Shoulder   | Axis Z | Accel: 0.0172
+Frame  683 | L_Shoulder   | Axis Z | Accel: -0.0155
+Frame  798 | L_Shoulder   | Axis Z | Accel: 0.1232
+Frame  664 | R_Shoulder   | Axis X | Accel: 0.0172
+Frame  665 | R_Shoulder   | Axis X | Accel: -0.0187
+Frame  798 | R_Shoulder   | Axis X | Accel: -0.1552
+Frame  664 | R_Shoulder   | Axis Z | Accel: -0.0172
+Frame  665 | R_Shoulder   | Axis Z | Accel: 0.0195
+Frame  683 | R_Shoulder   | Axis Z | Accel: 0.0197
+Frame  798 | R_Shoulder   | Axis Z | Accel: 0.0941
+Frame  650 | L_Elbow      | Axis X | Accel: -0.0444
+Frame  651 | L_Elbow      | Axis X | Accel: 0.0396
+Frame  669 | L_Elbow      | Axis X | Accel: -0.0471
+Frame  670 | L_Elbow      | Axis X | Accel: 0.0349
+Frame  671 | L_Elbow      | Axis X | Accel: 0.0193
+Frame  675 | L_Elbow      | Axis X | Accel: 0.0192
+Frame  676 | L_Elbow      | Axis X | Accel: -0.0195
+Frame  680 | L_Elbow      | Axis X | Accel: 0.0222
+Frame  681 | L_Elbow      | Axis X | Accel: -0.0227
+Frame  684 | L_Elbow      | Axis X | Accel: 0.0200
+Frame  707 | L_Elbow      | Axis X | Accel: -0.0274
+Frame  711 | L_Elbow      | Axis X | Accel: -0.0193
+Frame  712 | L_Elbow      | Axis X | Accel: 0.0191
+Frame  730 | L_Elbow      | Axis X | Accel: 0.0154
+Frame  735 | L_Elbow      | Axis X | Accel: 0.0223
+Frame  739 | L_Elbow      | Axis X | Accel: 0.0198
+Frame  791 | L_Elbow      | Axis X | Accel: -0.0253
+Frame  792 | L_Elbow      | Axis X | Accel: 0.0217
+Frame  794 | L_Elbow      | Axis X | Accel: -0.0357
+Frame  795 | L_Elbow      | Axis X | Accel: 0.0292
+Frame  798 | L_Elbow      | Axis X | Accel: -0.0818
+Frame  562 | L_Elbow      | Axis Y | Accel: 0.0185
+Frame  580 | L_Elbow      | Axis Y | Accel: 0.0217
+Frame  581 | L_Elbow      | Axis Y | Accel: -0.0409
+Frame  582 | L_Elbow      | Axis Y | Accel: 0.0224
+Frame  586 | L_Elbow      | Axis Y | Accel: 0.0198
+Frame  587 | L_Elbow      | Axis Y | Accel: -0.0389
+Frame  588 | L_Elbow      | Axis Y | Accel: 0.0154
+Frame  590 | L_Elbow      | Axis Y | Accel: 0.0204
+Frame  594 | L_Elbow      | Axis Y | Accel: 0.0151
+Frame  608 | L_Elbow      | Axis Y | Accel: 0.0296
+Frame  609 | L_Elbow      | Axis Y | Accel: -0.0335
+Frame  651 | L_Elbow      | Axis Y | Accel: -0.0191
+Frame  657 | L_Elbow      | Axis Y | Accel: -0.0396
+Frame  658 | L_Elbow      | Axis Y | Accel: 0.0452
+Frame  664 | L_Elbow      | Axis Y | Accel: 0.0158
+Frame  665 | L_Elbow      | Axis Y | Accel: 0.0650
+Frame  666 | L_Elbow      | Axis Y | Accel: -0.0671
+Frame  669 | L_Elbow      | Axis Y | Accel: -0.0615
+Frame  670 | L_Elbow      | Axis Y | Accel: 0.0565
+Frame  673 | L_Elbow      | Axis Y | Accel: -0.0219
+Frame  684 | L_Elbow      | Axis Y | Accel: 0.0244
+Frame  685 | L_Elbow      | Axis Y | Accel: 0.0198
+Frame  686 | L_Elbow      | Axis Y | Accel: -0.0547
+Frame  687 | L_Elbow      | Axis Y | Accel: -0.0260
+Frame  688 | L_Elbow      | Axis Y | Accel: 0.0278
+Frame  756 | L_Elbow      | Axis Y | Accel: -0.0171
+Frame  760 | L_Elbow      | Axis Y | Accel: -0.0211
+Frame  791 | L_Elbow      | Axis Y | Accel: -0.0216
+Frame  792 | L_Elbow      | Axis Y | Accel: 0.0218
+Frame  794 | L_Elbow      | Axis Y | Accel: -0.0224
+Frame  795 | L_Elbow      | Axis Y | Accel: 0.0216
+Frame  798 | L_Elbow      | Axis Y | Accel: -0.0405
+Frame  561 | L_Elbow      | Axis Z | Accel: -0.0727
+Frame  562 | L_Elbow      | Axis Z | Accel: 0.0727
+Frame  567 | L_Elbow      | Axis Z | Accel: -0.0160
+Frame  568 | L_Elbow      | Axis Z | Accel: 0.0177
+Frame  569 | L_Elbow      | Axis Z | Accel: -0.0216
+Frame  570 | L_Elbow      | Axis Z | Accel: 0.0170
+Frame  580 | L_Elbow      | Axis Z | Accel: 0.0487
+Frame  581 | L_Elbow      | Axis Z | Accel: -0.1138
+Frame  582 | L_Elbow      | Axis Z | Accel: 0.0576
+Frame  590 | L_Elbow      | Axis Z | Accel: -0.0206
+Frame  591 | L_Elbow      | Axis Z | Accel: 0.0261
+Frame  592 | L_Elbow      | Axis Z | Accel: -0.0199
+Frame  603 | L_Elbow      | Axis Z | Accel: -0.0173
+
+... and 12648 more entries
