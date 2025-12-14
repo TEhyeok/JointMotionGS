@@ -1,0 +1,45 @@
+# Ignore EVERYTHING except code files
+*
+
+# Allow Python scripts
+!*.py
+
+# Allow configuration files
+!.gitignore
+!README.md
+!requirements.txt
+
+# Allow camera calibration JSON
+!camera_calibration/
+!camera_calibration/*.json
+
+# Allow key output JSONs (small size)
+!skeleton_3d.json
+!skeleton_3d_smoothed.json
+!skeleton_3d_gaps_only.json
+
+# Deny large files explicitly
+*.MOV
+*.mov
+*.mp4
+*.avi
+*.blend
+*.zip
+*.npz
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.png
+*.jpg
+*.jpeg
+
+# Deny directories
+experiment data/
+models/
+SMPL_blender_addon/
+sapiens/
+Depth-Anything-V2/
+motion-blender-gs/
+__pycache__/
+.git/
